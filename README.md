@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated.** This repository is no longer maintained and has been archived. It is kept read-only for reference.
+
 # Advanced Unity MCP from Code Maestro
 
 **Control Unity with AI through natural language commands.**
